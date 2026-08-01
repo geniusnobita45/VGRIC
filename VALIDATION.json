@@ -1,0 +1,13 @@
+{
+  "frame_count": 300,
+  "first_frame": "frame_0000.webp",
+  "last_frame": "frame_0299.webp",
+  "continuous_numbering": true,
+  "empty_frames": 0,
+  "application_ts_tsx_files": 18,
+  "animation_components": [
+    "components/scroll-animation/ScrollFrameHero.tsx",
+    "components/scroll-animation/useFrameSequence.ts"
+  ],
+  "manifest_route": "app/api/frames/route.ts"
+}

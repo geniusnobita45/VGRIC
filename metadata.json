@@ -1,0 +1,6 @@
+{
+  "name": "Vipata Gulab Rani Inter College",
+  "description": "Official website for Vipata Gulab Rani Inter College in Kanpur Nagar - Shaping Minds, Building Futures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
